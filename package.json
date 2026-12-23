@@ -1,0 +1,8 @@
+{
+  "name": "read-receipt-tracker-node",
+  "version": "2.1.0",
+  "private": true,
+  "main": "index.js",
+  "engines": { "node": ">=18" },
+  "scripts": { "start": "node index.js" }
+}
